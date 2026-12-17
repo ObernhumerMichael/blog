@@ -67,7 +67,7 @@ jobs:
       # per §10's order (IMPLEMENTATION_PLAN.md §8.5). A GitHub Action, not
       # an npm dependency, same reasoning as lychee above (AD-11's own
       # JS-budget discipline shouldn't grow node_modules to measure it).
-      - uses: treosh/lighthouse-ci-action@v12
+      - uses: treosh/lighthouse-ci-action@v13
         with:
           configPath: './lighthouserc.cjs'
 
